@@ -1,17 +1,25 @@
-# escrever
+# MySQL e bancos de dados SQL
 
-Bancos de dados são conjuntos de
+> Bancos de dados são conjuntos de tabelas
 
-tabelas são conjuntos de 
+> Tabelas são conjuntos de registros
 
-registros
+> registros são formados por campos
 
-campos
+> Todos armazenados em /var/lib/mysql
+
+* Criar um banco de dados SQL, que é um "container" de tabelas:
 
 ```sql
---criar banco de dados SQL
+--Isso é um comentário
+/*
+Isso é um
+comentário
+de múltiplas linhas
+*/
 create database nome;
 ```
+* Dentro dos bancos de dados criam-se tabelas para armazenar registros:
 
 ```sql
 
@@ -26,13 +34,16 @@ nacionalidade varchar(20)
 );
 
 ```
+* Os comandos de visualização do mysql são os seguintes:
 
-show databases;
+```sql
 
-use cadastro;
+show databases; -- Mostrar bancos de dados na máquina
 
-status;
+use cadastro; -- Escolher um banco de dados específico, chamado 'cadastro'
 
-show tables;
+status; -- Exibir qual banco de dados atual
 
-describe pessoas;
+show tables; -- Mostrar as tabelas do banco de dados atual 
+
+describe pessoas; -- Descrever a tabela pessoas
