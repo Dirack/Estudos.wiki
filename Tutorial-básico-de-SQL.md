@@ -14,6 +14,7 @@ create database nome;
 ```
 
 ```sql
+
 --criar tabela SQL
 create table pessoas(
 nome varchar(30),
@@ -25,3 +26,13 @@ nacionalidade varchar(20)
 );
 
 ```
+
+show databases;
+
+use cadastro;
+
+status;
+
+show tables;
+
+describe pessoas;
