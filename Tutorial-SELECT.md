@@ -1,0 +1,1 @@
+_comando SELECT  do SQL_
