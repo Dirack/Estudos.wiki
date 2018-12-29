@@ -47,3 +47,10 @@ status; -- Exibir qual banco de dados atual
 show tables; -- Mostrar as tabelas do banco de dados atual 
 
 describe pessoas; -- Descrever a tabela pessoas
+```
+
+* Para apagar um banco de dados é simples, basta utilizar o comando _drop_:
+
+```sql
+drop database exemplo;
+```
