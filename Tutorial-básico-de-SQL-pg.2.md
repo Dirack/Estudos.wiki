@@ -4,3 +4,15 @@ create database exemplo
 default character set utf8
 default collate utf8_general_ci;
 ```
+
+* Exportar dump pelo terminal: 
+
+```shell
+mysqldump -uroot -p1234 nomedobanco > nomedobanco.sql
+```
+
+* Importar dump pelo terminal: 
+
+```shell
+mysql -uroot -psenha123 nomedobanco < nomedobanco.sql
+```
