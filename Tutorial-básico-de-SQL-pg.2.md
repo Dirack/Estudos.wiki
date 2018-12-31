@@ -21,3 +21,10 @@ select * from tabela where campo='P_P%';
 
 select distinct nacionalidade from cadastro
 order by nacionalidade;
+
+select count(*) from estudos; --quantas linhas
+
+select max(score) from estudos;
+select min(score) from estudos;
+select sum(score) from estudos;
+select avg(score) from estudos;
