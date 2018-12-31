@@ -19,4 +19,5 @@ mysql -uroot -psenha123 nomedobanco < nomedobanco.sql
 
 select * from tabela where campo='P_P%';
 
-select distinct nacionalidade from cadastro;
+select distinct nacionalidade from cadastro
+order by nacionalidade;
