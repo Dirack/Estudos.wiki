@@ -16,3 +16,7 @@ mysqldump -uroot -p1234 nomedobanco > nomedobanco.sql
 ```shell
 mysql -uroot -psenha123 nomedobanco < nomedobanco.sql
 ```
+
+select * from tabela where campo='P_P%';
+
+select distinct nacionalidade from cadastro;
