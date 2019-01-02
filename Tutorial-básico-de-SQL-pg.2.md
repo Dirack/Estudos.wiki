@@ -28,3 +28,13 @@ select max(score) from estudos;
 select min(score) from estudos;
 select sum(score) from estudos;
 select avg(score) from estudos;
+
+Abra o prompt ou terminal (Linux/Unix) e digite o seguinte comando:
+
+ 
+```shell
+shell> mysqldump -u <usuario> -p<senha> mysql > mysql.sql
+```
+
+O comando acima, copia o banco de dados mysql para o diretório raiz do usuário atual do sistema operacional.
+
