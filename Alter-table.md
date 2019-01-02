@@ -5,6 +5,18 @@ modify column profissao varchar(20) not null default ' ';
 ```
 
 ```sql
+alter table cursos
+add column id int first;
+
+alter table cursos
+add primary key (id);
+
+--Apagar uma coluna da tabela
+alter table pessoas
+drop column profissao;
+```
+
+```sql
 --Modificar nome do campo da tabela
 --Altera as constraints
 alter table pessoas
