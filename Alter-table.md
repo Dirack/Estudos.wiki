@@ -11,5 +11,13 @@ change column profissao prof varchar(20);
 alter table pessoas
 rename to gafanhotos;
 
+```sql
 --Unique permite a unicidade das linhas
-create table if not exists
+create table if not exists cursos(
+nome varchar(30) not null unique,
+descricao text,
+carga int unsigned,
+totalaulas int,
+ano year
+) default charset=utf8;
+```
