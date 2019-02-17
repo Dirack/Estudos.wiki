@@ -8,6 +8,16 @@ Para tanto, abra o menu 'Text Editor' do gedit e acesse 'Manage External Tools',
 ![Manage external tools do gedit](https://github.com/Dirack/Images/blob/master/Screenshot%20from%202019-02-17%2014-40-46.png)
 
 A janela do 'Manage External Tools' abrirá em seguida. Você poderá adicionar seus próprios scripts do Shell
-clicando no botão '+' no canto inferior esquerdo da tela 'Manage External Tools'.
+clicando no botão '+' no canto inferior esquerdo da tela 'Manage External Tools'. Salve um atalho de teclado em 
+'Shortcut Key' para ativar a execução do seu script (Deve ser um atalho que ainda não é usado). 
+E escolha 'insert at cursor position' para direcionar a saída do seu script
+à posição atual do cursor no arquivo de texto que estiver aberto no gedit.
+Exemplo, na imagem abaixo tem um script que adiciona a saída "<button>Botão</button>"
+ ao meu arquivo de texto, quando pressiono 
+'Ctrl+Alt+B':
 
 ![Editando manage external tools do gedit](https://github.com/Dirack/Images/blob/master/Screenshot%20from%202019-02-17%2014-41-05.png)
+
+Exemplo da saída do script da imagem acima quando o atalho 'Crtl+Alt+B' é pressionado:
+
+![Saída do script em manage external tools do gedit](https://github.com/Dirack/Images/blob/master/Screenshot%20from%202019-02-17%2015-01-40.png)
