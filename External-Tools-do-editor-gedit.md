@@ -3,6 +3,8 @@
 >A ferramenta external tools do editor de texto gedit permite executar scripts do Shell a partir de 
 >atalhos do teclado e direcionar a saída para o próprio arquivo de texto que está aberto no gedit.
 
+[Exemplos de uso](https://github.com/Dirack/Estudos/tree/master/Manage_External_Tools)
+
 Para tanto, abra o menu 'Text Editor' do gedit e acesse 'Manage External Tools', como na imagem abaixo:
 
 ![Manage external tools do gedit](https://github.com/Dirack/Images/blob/master/Screenshot%20from%202019-02-17%2014-40-46.png)
