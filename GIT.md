@@ -43,8 +43,29 @@ git reset --mixed <commit>
 git reset --hard <commit>
 ```
 * Retornar versão anterior de um arquivo
+
 ```shell
 git checkout HEAD -- <file>
+```
+
+### Visualizar branch
+
+* Atualizar branch local com branch remoto 
+
+```shell
+git pull origin <branch>
+```
+
+* Exibir os commits em uma coluna
+
+```shell
+git log --pretty=oneline
+```
+
+* Enviar atualizações do branch local para o remoto
+
+```shell
+git push origin <branch>
 ```
 
 ### Remover branch
@@ -58,6 +79,32 @@ git branch :<branch>
 
 ```shell
 git branch -D <branch>
+```
+
+### Adicionar tags ao commit
+
+* Mostrar todas as tags cadastradas no repositório local
+
+```shell
+git tag
+```
+
+* Adicionar nova tag v0.1 ao commit atual
+
+```shell
+git tag -a v0.1 -m "Mensagem da tag"
+```
+
+* Mostrar tag v0.1
+
+```shell
+git show v0.1
+```
+
+* Enviar tags do repositório local para o repositório remoto
+
+```shell
+git push --tags
 ```
 
 ### Repositórios remotos
