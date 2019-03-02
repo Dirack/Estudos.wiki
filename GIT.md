@@ -3,14 +3,25 @@
 
 ### Configurando o GIT
 
+* Configurando o usuário global
+
 ```shell
 git config --global user.name "Nome do Usuário"
 
 git config --gloal user.email "rodolfo_profissional@hotmail.com"
-
-git config --list # Exibir lista de variáveis configuradas
 ```
 
+* Configurando o usuário local
+
+```shell
+git config user.name "Nome do Usuário"
+
+git config user.email "rodolfo_profissional@hotmail.com"
+```
+
+```shell
+git config --list # Exibir lista de variáveis configuradas
+```
 
 ### Resetando os commits feitos
 
@@ -51,13 +62,44 @@ git branch -D <branch>
 
 ### Repositórios remotos
 
+* Visualizar repositórios remotos atribuídos ao repositório local
+
 ```shell
 git remote -v
 ```
 
+* Trocar de repositório remoto HTTP para SSH. 
+
+Após criar uma chave SSH para a sua máquina, e adicioná-la a sua
+conta no github, você precisa trocar os remotos para HTTP. 
+Exemplo, a saída do comando git remote -v deverá mostrar seus remotos com a comunicação via
+protocolo HTTP. Assim:
+
 ```shell
-git remote add origin https://github.com/Dirack/<pasta repositório>.git
+git remote -v
+origin	https://github.com/<User>/<remoto>.git (fetch)
+origin	https://github.com/<User>/<remoto>.git (push)
+```
+Basta setar os remotos para protocolo SSH:
+
+```shell
+git remote set-url origin git@github.com:<User>/<remoto>.git
 ```
 
+A nova saída será:
 
+```shell
+git remote -v
+origin	git@github.com:<User>/<remoto>.git (fetch)
+origin	git@github.com:<User>/<remoto>.git (push)
+```
 
+### Adicionar repositório local ao Github
+
+* Depois de criar um repositório remoto vazio no site do Github com o mesmo nome do seu repositório local. 
+Adicione o repositório local ao remoto com os seguintes comandos
+
+```shell
+git remote add origin https://github.com/Dirack/<nome pasta repositório>.git
+git push -u origin master
+```
