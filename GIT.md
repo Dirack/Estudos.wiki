@@ -73,7 +73,7 @@ git push origin <branch>
 * Remover branch no repositório remoto
 
 ```shell
-git branch :<branch>
+git push origin :<branch>
 ```
 * Remover branch no repositório local
 
